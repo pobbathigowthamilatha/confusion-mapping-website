@@ -1,8 +1,12 @@
-import { NextResponse } from "next/server";
+import type { NextApiRequest, NextApiResponse } from 'next';
 
-export async function POST(req: Request) {
+export default async function handler(req: NextApiRequest, res: NextApiResponse) {
+    if (req.method !== 'POST') {
+        return res.status(405).json({ result: "Method Not Allowed" });
+    }
+
     try {
-        const { query } = await req.json();
+        const { query } = req.body;
 
         const response = await fetch(
             `https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent?key=${process.env.GEMINI_API_KEY}`,
@@ -50,14 +54,13 @@ Action Steps:
             data?.error?.message ||
             "No response from AI";
 
-        return NextResponse.json({ result: aiText });
+        return res.status(200).json({ result: aiText });
 
     } catch (error) {
         console.error("API Error:", error);
 
-        return NextResponse.json(
-            { result: "Server error while calling AI" },
-            { status: 500 }
+        return res.status(500).json(
+            { result: "Server error while calling AI" }
         );
     }
 }
