@@ -1,125 +1,122 @@
+
 Confusion Mapping Website
 
-Confusion Mapping Website is a web-based tool built with Next.js that helps users analyze and map out their thoughts, ideas, or confusions in a structured way. Users can log in, track history, categorize entries with tags, and export their results as PDFs. This project is designed as a frontend-focused website with safe local storage for user data, ensuring no backend disruption during testing or prototyping.
+Overview
 
+Confusion Mapping Website is a Next.js web application designed to help users track, analyze, and resolve personal or work-related confusions efficiently.
+Users can log in, create entries about their confusion, get AI-powered analysis, view their history, and export results as PDF for future reference.
 
----
+Key features:
 
-🚀 Features
+User authentication (Sign Up / Login with email or Google)
 
-User Authentication: Simple login system with secure handling (Supabase-powered).
+Input your confusion and get analysis powered by AI
 
-Confusion Mapping: Users can type in confusions or ideas, and the system provides analysis.
+Save history of confusions locally
 
-History Tracking: Automatically stores past entries in a safe, local storage-based history.
+Tag system for organizing confusions
 
-Tag System: Categorize and organize entries with custom tags.
+Export results as PDF
 
-Export as PDF: Users can export their mapped content and history for offline use.
-
-Clean Dashboard: Simple, user-friendly interface with an intuitive green theme.
-
-
-
----
-
-🛠 Technologies Used
-
-Next.js 16 – Frontend framework
-
-React – UI components
-
-Supabase – Authentication and optional backend (safe prototype integration)
-
-Local Storage – For storing history and tags safely on the frontend
-
-Tailwind CSS – Styling and responsive design
-
-jsPDF – PDF export functionality
+Clean and responsive dashboard interface
 
 
 
 ---
 
-📦 Getting Started
+Getting Started
+
+Prerequisites
+
+Make sure you have installed:
+
+Node.js v18+
+
+npm (comes with Node.js)
+
+
+Installation
 
 1. Clone the repository:
 
+
+
 git clone https://github.com/pobbathigowthamilatha/confusion-mapping-website.git
+
+2. Navigate to the project folder:
+
+
+
 cd confusion-mapping-website
 
+3. Install dependencies:
 
-2. Install dependencies:
+
 
 npm install
 
-
-3. Setup environment variables:
-Create a .env.local file with the following variables:
-
-NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
-NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+4. Create a .env.local file with the following environment variables:
 
 
-4. Run the development server:
+
+NEXT_PUBLIC_SUPABASE_URL=YOUR_SUPABASE_URL
+NEXT_PUBLIC_SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
+NEXT_PUBLIC_GEMINI_KEY=YOUR_GEMINI_API_KEY
+
+5. Start the development server:
+
+
 
 npm run dev
 
-Open http://localhost:3000 to view in your browser.
+Open http://localhost:3000 in your browser.
+
+
+---
+
+Usage
+
+1. Sign up or log in with Google.
+
+
+2. Enter your confusion in the dashboard.
+
+
+3. Get AI-powered analysis instantly.
+
+
+4. Save or export the result as PDF.
+
+
+5. View history and tags to track past confusions.
 
 
 
 
 ---
 
-📁 Folder Structure
+Deployment
 
-app/ – Main Next.js app files
+This project can be deployed easily on Vercel:
 
-.next/ – Auto-generated cache (do not edit manually)
-
-public/ – Static assets
-
-components/ – Reusable UI components
-
-utils/ – Helper functions (PDF export, local storage management)
+1. Connect the GitHub repository to Vercel.
 
 
-
----
-
-🌐 Deployment
-
-This website can be deployed on Vercel for free:
-
-1. Connect your GitHub repository to Vercel.
+2. Add your .env variables in Vercel dashboard.
 
 
-2. Use default settings for Next.js deployment.
+3. Click Deploy, and your website will go live.
 
 
-3. Set the same environment variables in Vercel dashboard.
+Contributing
 
-
-4. Click Deploy and your website will be live!
-
-
+Feel free to fork this repository and submit pull requests. For major changes, please open an issue first to discuss what you would like to change.
 
 
 ---
 
-💡 Future Improvements
+License
 
-Add a search and filter option for history entries.
-
-Implement themes and customization for the dashboard.
-
-Enable collaboration or sharing of mapped confusions.
+This project is open source and available under the MIT License.
 
 
-
----
-
-📜 License
-
-This project is open-source and available under the MIT License.
