@@ -1,36 +1,125 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Confusion Mapping Website
 
-## Getting Started
+Confusion Mapping Website is a web-based tool built with Next.js that helps users analyze and map out their thoughts, ideas, or confusions in a structured way. Users can log in, track history, categorize entries with tags, and export their results as PDFs. This project is designed as a frontend-focused website with safe local storage for user data, ensuring no backend disruption during testing or prototyping.
 
-First, run the development server:
 
-```bash
+---
+
+🚀 Features
+
+User Authentication: Simple login system with secure handling (Supabase-powered).
+
+Confusion Mapping: Users can type in confusions or ideas, and the system provides analysis.
+
+History Tracking: Automatically stores past entries in a safe, local storage-based history.
+
+Tag System: Categorize and organize entries with custom tags.
+
+Export as PDF: Users can export their mapped content and history for offline use.
+
+Clean Dashboard: Simple, user-friendly interface with an intuitive green theme.
+
+
+
+---
+
+🛠 Technologies Used
+
+Next.js 16 – Frontend framework
+
+React – UI components
+
+Supabase – Authentication and optional backend (safe prototype integration)
+
+Local Storage – For storing history and tags safely on the frontend
+
+Tailwind CSS – Styling and responsive design
+
+jsPDF – PDF export functionality
+
+
+
+---
+
+📦 Getting Started
+
+1. Clone the repository:
+
+git clone https://github.com/pobbathigowthamilatha/confusion-mapping-website.git
+cd confusion-mapping-website
+
+
+2. Install dependencies:
+
+npm install
+
+
+3. Setup environment variables:
+Create a .env.local file with the following variables:
+
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+
+
+4. Run the development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 to view in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+📁 Folder Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+app/ – Main Next.js app files
 
-## Deploy on Vercel
+.next/ – Auto-generated cache (do not edit manually)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+public/ – Static assets
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+components/ – Reusable UI components
+
+utils/ – Helper functions (PDF export, local storage management)
+
+
+
+---
+
+🌐 Deployment
+
+This website can be deployed on Vercel for free:
+
+1. Connect your GitHub repository to Vercel.
+
+
+2. Use default settings for Next.js deployment.
+
+
+3. Set the same environment variables in Vercel dashboard.
+
+
+4. Click Deploy and your website will be live!
+
+
+
+
+---
+
+💡 Future Improvements
+
+Add a search and filter option for history entries.
+
+Implement themes and customization for the dashboard.
+
+Enable collaboration or sharing of mapped confusions.
+
+
+
+---
+
+📜 License
+
+This project is open-source and available under the MIT License.
